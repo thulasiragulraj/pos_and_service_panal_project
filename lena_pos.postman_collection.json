@@ -1,0 +1,2907 @@
+{
+  "info": {
+    "_postman_id": "e4db454c-6903-4c0a-8c30-60985a24706b",
+    "name": "lena_pos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48351098",
+    "_collection_link": "https://go.postman.co/collection/48351098-e4db454c-6903-4c0a-8c30-60985a24706b?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "api",
+      "item": [
+        {
+          "name": "auth",
+          "item": [
+            {
+              "name": "register.php",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"name\": \"manoj\",\r\n  \"username\": \"manoj\",\r\n  \"email\": \"manoj@gmail.com\",\r\n  \"phone\": \"9071141211\",\r\n  \"password\": \"Manoj@123\",\r\n  \"store_id\": 2\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/auth/register.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "auth",
+                    "register.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "add_user.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM3MzA1NDMsIm5iZiI6MTc3MzczMDU0MywiZXhwIjoxNzczODE2OTQzLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.ZKZmiKnxN3cS2zeGz64kaYTmlLu299Ta6dYiKd8c2MM",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"name\": \"manager2\",\r\n  \"username\": \"manager2\",\r\n  \"email\": \"manager2@gmail.com\",\r\n  \"phone\": \"9118543213\",\r\n  \"password\": \"Manager@123\",\r\n  \"role_id\": 2,\r\n  \"store_id\": 2\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/auth/add_user.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "auth",
+                    "add_user.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "login.php",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"email\": \"manager1@gmail.com\",\r\n  \"password\": \"Manager@123\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/auth/login.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "auth",
+                    "login.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "logout.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "brands",
+          "item": [
+            {
+              "name": "add.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM0NzQ4NjcsIm5iZiI6MTc3MzQ3NDg2NywiZXhwIjoxNzczNTYxMjY3LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.wsWxiNzOVfBrj3OlAR3GYlm790aIQ65BAq67fZT8ojQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"brand_name\": \"Samsung\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/brands/add.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "brands",
+                    "add.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "customers",
+          "item": [
+            {
+              "name": "create.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM0ODM0NzcsIm5iZiI6MTc3MzQ4MzQ3NywiZXhwIjoxNzczNTY5ODc3LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6NCwicm9sZV9pZCI6Mywic3RvcmVfaWQiOjEsIm5hbWUiOiJiYWxhIiwidXNlcm5hbWUiOiJiYWxhIiwiZW1haWwiOiJiYWxhQGdtYWlsLmNvbSIsInBob25lIjoiOTA3NjU0MzIxMSIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19._-LqP3fp-pQI0S21ZzxhDXNF57U-WrV1U6OWp-61Phs",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"customer_name\": \"Ravi Kumar\",\r\n  \"phone\": \"9870543210\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/customers/create.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "customers",
+                    "create.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzQ0MTU2MzQsIm5iZiI6MTc3NDQxNTYzNCwiZXhwIjoxNzc0NTAyMDM0LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.D0XhMB2R8VSt0lTHE9FjUx7-yUx8HqCHHOn6JUkHI2w",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/customers/list.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "customers",
+                    "list.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "view.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM2MzU3MDksIm5iZiI6MTc3MzYzNTcwOSwiZXhwIjoxNzczNzIyMTA5LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6NCwicm9sZV9pZCI6Mywic3RvcmVfaWQiOjEsIm5hbWUiOiJiYWxhIiwidXNlcm5hbWUiOiJiYWxhIiwiZW1haWwiOiJiYWxhQGdtYWlsLmNvbSIsInBob25lIjoiOTA3NjU0MzIxMSIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19.o9tfiLoaKYJOxUegfUSogoP9aOskUyHdVScKDJ3Duso",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/customers/view.php?id=1",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "customers",
+                    "view.php"
+                  ],
+                  "query": [
+                    {
+                      "key": "id",
+                      "value": "1"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM0ODQ3MjQsIm5iZiI6MTc3MzQ4NDcyNCwiZXhwIjoxNzczNTcxMTI0LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.gImT7M2UElZwl01dj3TtLdI4kUUPB3hNfAnsbgc5NyY",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"id\": 1,\r\n  \"customer_name\": \"Ravi Kumar\",\r\n  \"phone\": \"9876543210\",\r\n  \"email\": \"ravikumar@gmail.com\",\r\n  \"address\": \"Karaikudi, Tamil Nadu\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/customers/update.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "customers",
+                    "update.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "customer_request",
+          "item": [
+            {
+              "name": "create.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM4OTg1NjIsIm5iZiI6MTc3Mzg5ODU2MiwiZXhwIjoxNzczOTg0OTYyLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6Nywicm9sZV9pZCI6Mywic3RvcmVfaWQiOjEsIm5hbWUiOiJzaXZhIiwidXNlcm5hbWUiOiJzaXZhIiwiZW1haWwiOiJzaXZhQGdtYWlsLmNvbSIsInBob25lIjoiOTA3NjU0MTIxMSIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19.GVy9GciY1a5Rm4fVUDaMEi7D9UkCk1aLaNTvJoXIjIY",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"customer_name\": \"Ragul\",\r\n  \"phone\": \"9876543210\",\r\n  \"address\": \"Kattur, Trichy\",\r\n  \"product_model_id\": 1,\r\n  \"quantity\": 1,\r\n  \"request_date\": \"2026-03-19\",\r\n  \"store_id\": 1,\r\n  \"status\": \"pending\",\r\n  \"notes\": \"Customer asked for delivery tomorrow\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/customer_request/create.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "customer_request",
+                    "create.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update_status.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM4OTg1NjIsIm5iZiI6MTc3Mzg5ODU2MiwiZXhwIjoxNzczOTg0OTYyLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6Nywicm9sZV9pZCI6Mywic3RvcmVfaWQiOjEsIm5hbWUiOiJzaXZhIiwidXNlcm5hbWUiOiJzaXZhIiwiZW1haWwiOiJzaXZhQGdtYWlsLmNvbSIsInBob25lIjoiOTA3NjU0MTIxMSIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19.GVy9GciY1a5Rm4fVUDaMEi7D9UkCk1aLaNTvJoXIjIY",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"id\": 5,\r\n  \"product_model_id\": 1,\r\n  \"quantity\": 1,\r\n  \"store_id\": 1,\r\n  \"status\": \"completed\",\r\n  \"imei_no\": \"IMEI1008\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/customer_request/update_status.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "customer_request",
+                    "update_status.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM4OTg1NjIsIm5iZiI6MTc3Mzg5ODU2MiwiZXhwIjoxNzczOTg0OTYyLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6Nywicm9sZV9pZCI6Mywic3RvcmVfaWQiOjEsIm5hbWUiOiJzaXZhIiwidXNlcm5hbWUiOiJzaXZhIiwiZW1haWwiOiJzaXZhQGdtYWlsLmNvbSIsInBob25lIjoiOTA3NjU0MTIxMSIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19.GVy9GciY1a5Rm4fVUDaMEi7D9UkCk1aLaNTvJoXIjIY",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/customer_request/list.php?q=ragul",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "customer_request",
+                    "list.php"
+                  ],
+                  "query": [
+                    {
+                      "key": "q",
+                      "value": "ragul"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "delete.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM5MDI3MjYsIm5iZiI6MTc3MzkwMjcyNiwiZXhwIjoxNzczOTg5MTI2LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6NSwicm9sZV9pZCI6Miwic3RvcmVfaWQiOjEsIm5hbWUiOiJtYW5hZ2VyMSIsInVzZXJuYW1lIjoibWFuYWdlcjEiLCJlbWFpbCI6Im1hbmFnZXIxQGdtYWlsLmNvbSIsInBob25lIjoiOTE3ODU0MzIxMyIsInJvbGUiOiJtYW5hZ2VyIiwic3RhdHVzIjoxfX0.VqZ0dQYFI9QHrvDe6Wz-rkjscrNvJhKpnt1j6Zh9PMo",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"id\": 2\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/customer_request/delete.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "customer_request",
+                    "delete.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "product_modules",
+          "item": [
+            {
+              "name": "create.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM5MTU1MzQsIm5iZiI6MTc3MzkxNTUzNCwiZXhwIjoxNzc0MDAxOTM0LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.zK0C_zjT5_A8NTSWsMzsbQS3OvblLSViQ0plW1GPBUQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"brand_id\": 1,\r\n  \"model_name\": \"samsung note 12\",\r\n  \"color\": \"orange\",\r\n  \"ram\": \"8GB\",\r\n  \"storage\": \"128GB\",\r\n   \"gst\": 18,\r\n  \"reorder_level\": 5\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/product_modules/create.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "product_modules",
+                    "create.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM2Mzk3MjcsIm5iZiI6MTc3MzYzOTcyNywiZXhwIjoxNzczNzI2MTI3LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.LvwxZf8IIRdmUL-Y1CJJWXaspAH97fN9WqONfMWB6rE",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"id\": 1,\r\n  \"brand_id\": 1,\r\n  \"model_name\": \"iPhone 15\",\r\n  \"color\": \"green\",\r\n  \"ram\": \"8GB\",\r\n  \"storage\": \"128GB\",\r\n  \"purchase_price\": 65000,\r\n  \"sale_price\": 72000,\r\n  \"reorder_level\": 5\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/product_modules/update.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "product_modules",
+                    "update.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM2Mzk3MjcsIm5iZiI6MTc3MzYzOTcyNywiZXhwIjoxNzczNzI2MTI3LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.LvwxZf8IIRdmUL-Y1CJJWXaspAH97fN9WqONfMWB6rE",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/product_modules/list.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "product_modules",
+                    "list.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "view.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM2MzU3MDksIm5iZiI6MTc3MzYzNTcwOSwiZXhwIjoxNzczNzIyMTA5LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6NCwicm9sZV9pZCI6Mywic3RvcmVfaWQiOjEsIm5hbWUiOiJiYWxhIiwidXNlcm5hbWUiOiJiYWxhIiwiZW1haWwiOiJiYWxhQGdtYWlsLmNvbSIsInBob25lIjoiOTA3NjU0MzIxMSIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19.o9tfiLoaKYJOxUegfUSogoP9aOskUyHdVScKDJ3Duso",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/product_modules/view.php?id=1",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "product_modules",
+                    "view.php"
+                  ],
+                  "query": [
+                    {
+                      "key": "id",
+                      "value": "1"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "delete.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM2Mzk3MjcsIm5iZiI6MTc3MzYzOTcyNywiZXhwIjoxNzczNzI2MTI3LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.LvwxZf8IIRdmUL-Y1CJJWXaspAH97fN9WqONfMWB6rE",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\"id\":2}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/product_modules/delete.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "product_modules",
+                    "delete.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "import.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUwMjQ5MDMsIm5iZiI6MTc3NTAyNDkwMywiZXhwIjoxNzc1MTExMzAzLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.ZsQiptv5yJMx2osbtWLc7yQ0aQu0KICCBuN6yrSOtgc",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "file",
+                      "type": "file",
+                      "uuid": "3d12a750-e4f3-4779-9cf0-e976dc589457",
+                      "src": "/C:/Users/ragul/Downloads/products_module.csv"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/product_modules/import.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "product_modules",
+                    "import.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "suppliers",
+          "item": [
+            {
+              "name": "create.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM2Mzk3MjcsIm5iZiI6MTc3MzYzOTcyNywiZXhwIjoxNzczNzI2MTI3LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.LvwxZf8IIRdmUL-Y1CJJWXaspAH97fN9WqONfMWB6rE",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"supplier_name\": \"volvo Mobiles\",\r\n  \"contact_person\": \"Ramesh Kumar\",\r\n  \"phone\": \"9820003210\",\r\n  \"email\": \"volvomobiles@gmail.com\",\r\n  \"address\": \"No 12, Main Road, Chennai\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/suppliers/create.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "suppliers",
+                    "create.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM2Mzk3MjcsIm5iZiI6MTc3MzYzOTcyNywiZXhwIjoxNzczNzI2MTI3LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.LvwxZf8IIRdmUL-Y1CJJWXaspAH97fN9WqONfMWB6rE",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/suppliers/list.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "suppliers",
+                    "list.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "view.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            },
+            {
+              "name": "update.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM2Mzk3MjcsIm5iZiI6MTc3MzYzOTcyNywiZXhwIjoxNzczNzI2MTI3LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.LvwxZf8IIRdmUL-Y1CJJWXaspAH97fN9WqONfMWB6rE",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"id\": 1,\r\n  \"supplier_name\": \"A2B Mobiles\",\r\n  \"contact_person\": \"Ramesh Kumar\",\r\n  \"phone\": \"9870003210\",\r\n  \"email\": \"abcmobiles@gmail.com\",\r\n  \"address\": \"No 12, Main Road, Chennai\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/suppliers/update.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "suppliers",
+                    "update.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "delete.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM2Mzk3MjcsIm5iZiI6MTc3MzYzOTcyNywiZXhwIjoxNzczNzI2MTI3LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.LvwxZf8IIRdmUL-Y1CJJWXaspAH97fN9WqONfMWB6rE",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"id\":2\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/suppliers/delete.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "suppliers",
+                    "delete.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "users",
+          "item": [
+            {
+              "name": "list.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            },
+            {
+              "name": "update.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM2MzU3MDksIm5iZiI6MTc3MzYzNTcwOSwiZXhwIjoxNzczNzIyMTA5LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6NCwicm9sZV9pZCI6Mywic3RvcmVfaWQiOjEsIm5hbWUiOiJiYWxhIiwidXNlcm5hbWUiOiJiYWxhIiwiZW1haWwiOiJiYWxhQGdtYWlsLmNvbSIsInBob25lIjoiOTA3NjU0MzIxMSIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19.o9tfiLoaKYJOxUegfUSogoP9aOskUyHdVScKDJ3Duso",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"name\": \"bala\",\r\n  \"username\": \"bala\",\r\n  \"email\": \"bala@gmail.com\",\r\n  \"phone\": \"9811111210\",\r\n  \"password\": \"12345678\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/users/update.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "users",
+                    "update.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "view.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            },
+            {
+              "name": "delete.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "purchases",
+          "item": [
+            {
+              "name": "create.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM5MTU1MzQsIm5iZiI6MTc3MzkxNTUzNCwiZXhwIjoxNzc0MDAxOTM0LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.zK0C_zjT5_A8NTSWsMzsbQS3OvblLSViQ0plW1GPBUQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"supplier_id\": 1,\r\n  \"store_id\": 2,\r\n  \"invoice_no\": \"INV-1002\",\r\n  \"purchase_date\": \"2026-03-17\",\r\n  \"payment_status\": \"paid\",\r\n  \"items\": [\r\n    {\r\n      \"product_model_id\": 1,\r\n      \"quantity\": 2,\r\n      \"purchase_price\": 10000,\r\n      \"sale_price\": 12000,\r\n      \"gst\": 18,\r\n      \"imei_numbers\": [\r\n        \"IMEI1013\",\r\n        \"IMEI1014\"\r\n      ],\r\n      \"serial_numbers\": [\r\n        \"SER1013\",\r\n        \"SER1014\"\r\n      ],\r\n      \"barcodes\": [\r\n        \"BAR1013\",\r\n        \"BAR1014\"\r\n      ]\r\n    },\r\n    {\r\n      \"product_model_id\": 3,\r\n      \"quantity\": 1,\r\n      \"purchase_price\": 5000,\r\n      \"sale_price\": 6500,\r\n      \"gst\": 18,\r\n      \"imei_numbers\": [\r\n        \"IMEI1015\"\r\n      ],\r\n      \"serial_numbers\": [\r\n        \"SER1015\"\r\n      ],\r\n      \"barcodes\": [\r\n        \"BAR1015\"\r\n      ]\r\n    }\r\n  ]\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/purchases/create.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "purchases",
+                    "create.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "protocolProfileBehavior": {
+                "disableBodyPruning": true
+              },
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM3NDE4ODEsIm5iZiI6MTc3Mzc0MTg4MSwiZXhwIjoxNzczODI4MjgxLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.Bn3cAn28gCEDjxDwXAviFPXRis_UIC_T0cnYG8QA2aM",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/purchases/list.php?supplier_id=1",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "purchases",
+                    "list.php"
+                  ],
+                  "query": [
+                    {
+                      "key": "supplier_id",
+                      "value": "1"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "import.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            },
+            {
+              "name": "update_payment.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUwMjQ5MDMsIm5iZiI6MTc3NTAyNDkwMywiZXhwIjoxNzc1MTExMzAzLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.ZsQiptv5yJMx2osbtWLc7yQ0aQu0KICCBuN6yrSOtgc",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"purchase_id\": 10,\r\n  \"paid_amount\": 600\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/purchases/update_payment.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "purchases",
+                    "update_payment.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "stock",
+          "item": [
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzQwMDM5NzMsIm5iZiI6MTc3NDAwMzk3MywiZXhwIjoxNzc0MDkwMzczLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6OCwicm9sZV9pZCI6Mywic3RvcmVfaWQiOjIsIm5hbWUiOiJtYW5vaiIsInVzZXJuYW1lIjoibWFub2oiLCJlbWFpbCI6Im1hbm9qQGdtYWlsLmNvbSIsInBob25lIjoiOTA3MTE0MTIxMSIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19.YogKGtygu2u-f_UenmVoiwIgLxCNsSkYwyrI4XPQl-M",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/stock/list.php?q=BAR1010",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "stock",
+                    "list.php"
+                  ],
+                  "query": [
+                    {
+                      "key": "q",
+                      "value": "BAR1010"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "low_stock_alert.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM3MzQxOTMsIm5iZiI6MTc3MzczNDE5MywiZXhwIjoxNzczODIwNTkzLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6Niwicm9sZV9pZCI6Miwic3RvcmVfaWQiOjIsIm5hbWUiOiJtYW5hZ2VyMiIsInVzZXJuYW1lIjoibWFuYWdlcjIiLCJlbWFpbCI6Im1hbmFnZXIyQGdtYWlsLmNvbSIsInBob25lIjoiOTExODU0MzIxMyIsInJvbGUiOiJtYW5hZ2VyIiwic3RhdHVzIjoxfX0.LJIAyFuQmam2tvRNpDzlORJAudrYQVYVCXB1tdM0K6k",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/stock/low_stock_alert.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "stock",
+                    "low_stock_alert.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "download.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM5MTU1MzQsIm5iZiI6MTc3MzkxNTUzNCwiZXhwIjoxNzc0MDAxOTM0LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.zK0C_zjT5_A8NTSWsMzsbQS3OvblLSViQ0plW1GPBUQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/stock/download.php?store_id=1",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "stock",
+                    "download.php"
+                  ],
+                  "query": [
+                    {
+                      "key": "store_id",
+                      "value": "1"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "transfer.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM3NDE4ODEsIm5iZiI6MTc3Mzc0MTg4MSwiZXhwIjoxNzczODI4MjgxLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.Bn3cAn28gCEDjxDwXAviFPXRis_UIC_T0cnYG8QA2aM",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"stock_id\": 7,\r\n  \"from_store_id\": 1,\r\n  \"to_store_id\": 2,\r\n  \"transfer_date\": \"2026-03-17\",\r\n  \"status\": \"completed\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/stock/transfer.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "stock",
+                    "transfer.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM3NDE4ODEsIm5iZiI6MTc3Mzc0MTg4MSwiZXhwIjoxNzczODI4MjgxLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.Bn3cAn28gCEDjxDwXAviFPXRis_UIC_T0cnYG8QA2aM",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"id\": 6,\r\n  \"sale_price\": 75000\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/stock/update.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "stock",
+                    "update.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "view.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM3NDE4ODEsIm5iZiI6MTc3Mzc0MTg4MSwiZXhwIjoxNzczODI4MjgxLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.Bn3cAn28gCEDjxDwXAviFPXRis_UIC_T0cnYG8QA2aM",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/stock/view.php?id=6",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "stock",
+                    "view.php"
+                  ],
+                  "query": [
+                    {
+                      "key": "id",
+                      "value": "6"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "stock_transfer",
+          "item": [
+            {
+              "name": "list.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "stores",
+          "item": [
+            {
+              "name": "create.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM3NDE4ODEsIm5iZiI6MTc3Mzc0MTg4MSwiZXhwIjoxNzczODI4MjgxLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.Bn3cAn28gCEDjxDwXAviFPXRis_UIC_T0cnYG8QA2aM",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"store_name\": \"chennai store\",\r\n  \"branch_code\": \"ch001\",\r\n  \"city\": \"Chennai\",\r\n  \"address\": \"No.10, Anna Nagar, Chennai\",\r\n  \"phone\": \"9666543210\",\r\n  \"status\": 1\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/stores/create.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "stores",
+                    "create.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzQ0MTYzNDcsIm5iZiI6MTc3NDQxNjM0NywiZXhwIjoxNzc0NTAyNzQ3LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6NSwicm9sZV9pZCI6Miwic3RvcmVfaWQiOjEsIm5hbWUiOiJtYW5hZ2VyMSIsInVzZXJuYW1lIjoibWFuYWdlcjEiLCJlbWFpbCI6Im1hbmFnZXIxQGdtYWlsLmNvbSIsInBob25lIjoiOTE3ODU0MzIxMyIsInJvbGUiOiJtYW5hZ2VyIiwic3RhdHVzIjoxfX0.tYtEM3ZPAclhUlKLhFODflaj8o9JSAnrRXN23rE3_pU",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/stores/list.php?q=trichy",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "stores",
+                    "list.php"
+                  ],
+                  "query": [
+                    {
+                      "key": "q",
+                      "value": "trichy"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM4OTUyNzgsIm5iZiI6MTc3Mzg5NTI3OCwiZXhwIjoxNzczOTgxNjc4LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.JPEdqNWGSuYCEprM5h0kCqzhOZO7oWvXzmyumanZVow",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"id\": 1,\r\n  \"phone\": \"9999999999\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/stores/update.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "stores",
+                    "update.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "sales",
+          "item": [
+            {
+              "name": "create.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzQwMDA4ODksIm5iZiI6MTc3NDAwMDg4OSwiZXhwIjoxNzc0MDg3Mjg5LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6OCwicm9sZV9pZCI6Mywic3RvcmVfaWQiOjIsIm5hbWUiOiJtYW5vaiIsInVzZXJuYW1lIjoibWFub2oiLCJlbWFpbCI6Im1hbm9qQGdtYWlsLmNvbSIsInBob25lIjoiOTA3MTE0MTIxMSIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19.ooLXz3kV6McOqfBKMchDxo5c5o-MCEjterGx-SvcIiw",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"customer_id\": 1,\r\n  \"store_id\": 2,\r\n  \"sale_date\": \"2026-03-19\",\r\n  \"payment_mode\": \"cash\",\r\n  \"discount\": 100,\r\n  \"items\": [\r\n    {\r\n      \"barcode\": \"BAR1012\",\r\n      \"qty\": 1\r\n    }\r\n  ]\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/sales/create.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "sales",
+                    "create.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUwNjIyNjUsIm5iZiI6MTc3NTA2MjI2NSwiZXhwIjoxNzc1MTQ4NjY1LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.tdjPuuYp1NRVbRG-1dnODWxu5u1Vyv1YxuD3P5C6AeQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/sales/list.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "sales",
+                    "list.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "generate.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM5ODkxNjksIm5iZiI6MTc3Mzk4OTE2OSwiZXhwIjoxNzc0MDc1NTY5LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6Nywicm9sZV9pZCI6Mywic3RvcmVfaWQiOjEsIm5hbWUiOiJzaXZhIiwidXNlcm5hbWUiOiJzaXZhIiwiZW1haWwiOiJzaXZhQGdtYWlsLmNvbSIsInBob25lIjoiOTA3NjU0MTIxMSIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19.0gsnwc401PWbuper_HGTVeXgqVG6jgxofmYsFgFlhks",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"sale_id\":6\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/sales/generate.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "sales",
+                    "generate.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "discount.php",
+              "protocolProfileBehavior": {
+                "disableBodyPruning": true
+              },
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUwNTc1OTYsIm5iZiI6MTc3NTA1NzU5NiwiZXhwIjoxNzc1MTQzOTk2LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6Miwicm9sZV9pZCI6Mywic3RvcmVfaWQiOjEsIm5hbWUiOiJyYWd1bCIsInVzZXJuYW1lIjoicmFndWwiLCJlbWFpbCI6InJhZ3VsQGdtYWlsLmNvbSIsInBob25lIjoiOTk3NjU0MzIxMCIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19.sWeGo-P3fajyiE0zl-QL7PgMiyEEKdjdFhYUOnCxDIw",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"sale_id\": 8,\r\n  \"discount_type\": \"percentage\",\r\n  \"discount_value\": 5\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/sales/discount.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "sales",
+                    "discount.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "payment.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            },
+            {
+              "name": "invoice_generate.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUwNTc1OTYsIm5iZiI6MTc3NTA1NzU5NiwiZXhwIjoxNzc1MTQzOTk2LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6Miwicm9sZV9pZCI6Mywic3RvcmVfaWQiOjEsIm5hbWUiOiJyYWd1bCIsInVzZXJuYW1lIjoicmFndWwiLCJlbWFpbCI6InJhZ3VsQGdtYWlsLmNvbSIsInBob25lIjoiOTk3NjU0MzIxMCIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19.sWeGo-P3fajyiE0zl-QL7PgMiyEEKdjdFhYUOnCxDIw",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"sale_id\":8\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/sales/invoice_generate.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "sales",
+                    "invoice_generate.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "reports",
+          "item": [
+            {
+              "name": "sales_reports_list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM5ODU2NzYsIm5iZiI6MTc3Mzk4NTY3NiwiZXhwIjoxNzc0MDcyMDc2LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.IXi9fzNBNXjulh_R1BetJC6jrNQn7nTHLhyWq6Y32bo",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/reports/sales_reports_list.php?store_id=1",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "reports",
+                    "sales_reports_list.php"
+                  ],
+                  "query": [
+                    {
+                      "key": "store_id",
+                      "value": "1"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "stocks_reports_list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM5ODU2NzYsIm5iZiI6MTc3Mzk4NTY3NiwiZXhwIjoxNzc0MDcyMDc2LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.IXi9fzNBNXjulh_R1BetJC6jrNQn7nTHLhyWq6Y32bo",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/reports/stocks_reports_list.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "reports",
+                    "stocks_reports_list.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "purchases_reports_list.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            },
+            {
+              "name": "customer_reports_list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzM5ODU2NzYsIm5iZiI6MTc3Mzk4NTY3NiwiZXhwIjoxNzc0MDcyMDc2LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.IXi9fzNBNXjulh_R1BetJC6jrNQn7nTHLhyWq6Y32bo",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/reports/customer_reports_list.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "reports",
+                    "customer_reports_list.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "dashboard",
+          "item": [
+            {
+              "name": "dashboard.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUwNjIyNjUsIm5iZiI6MTc3NTA2MjI2NSwiZXhwIjoxNzc1MTQ4NjY1LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.tdjPuuYp1NRVbRG-1dnODWxu5u1Vyv1YxuD3P5C6AeQ",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/api/dashboard/dashboard.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "api",
+                    "dashboard",
+                    "dashboard.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "service",
+      "item": [
+        {
+          "name": "products",
+          "item": [
+            {
+              "name": "create.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUxMDY5ODQsIm5iZiI6MTc3NTEwNjk4NCwiZXhwIjoxNzc1MTkzMzg0LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.MYK4BE8S3fRJoq9n1iz--xfk42vNQC8Gj4eSMOvfXaM",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/products/list.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "products",
+                    "list.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "import.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            },
+            {
+              "name": "update.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "model",
+          "item": [
+            {
+              "name": "create.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUxMTg0MTgsIm5iZiI6MTc3NTExODQxOCwiZXhwIjoxNzc1MjA0ODE4LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.5_P2J48X3rjI-GyDAKK9tS2nVDUx6I9K1e85wCG5w4U",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"brand_id\": 1,\r\n  \"model_name\": \"S25 Ultra\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/model/create.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "model",
+                    "create.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUxMTg0MTgsIm5iZiI6MTc3NTExODQxOCwiZXhwIjoxNzc1MjA0ODE4LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.5_P2J48X3rjI-GyDAKK9tS2nVDUx6I9K1e85wCG5w4U",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/model/list.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "model",
+                    "list.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUxMTg0MTgsIm5iZiI6MTc3NTExODQxOCwiZXhwIjoxNzc1MjA0ODE4LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.5_P2J48X3rjI-GyDAKK9tS2nVDUx6I9K1e85wCG5w4U",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"id\": 1,\r\n  \"brand_id\": 1,\r\n  \"model_name\": \"S26 Ultra\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/model/update.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "model",
+                    "update.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "purchase",
+          "item": [
+            {
+              "name": "create.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            },
+            {
+              "name": "update.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUxNDU3ODYsIm5iZiI6MTc3NTE0NTc4NiwiZXhwIjoxNzc1MjMyMTg2LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.QUVI1OL0-sjsn_hCBHfp1iHgQrq5Wi11Ir8XLrR6BKE",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"purchase_id\": 4,\r\n  \"paid_amount\":2000\r\n  \r\n\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/purchase/update.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "purchase",
+                    "update.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUxMjM4OTEsIm5iZiI6MTc3NTEyMzg5MSwiZXhwIjoxNzc1MjEwMjkxLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.r7ie6I8AllVG1jviyEjTI1ssE4r-KqENMOld7a5Kn_w",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/purchase/list.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "purchase",
+                    "list.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "import.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "stock",
+          "item": [
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUxOTQxODMsIm5iZiI6MTc3NTE5NDE4MywiZXhwIjoxNzc1MjgwNTgzLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.sa69tVHfdnu4myu4GE_TBg9-ScVMyxTt4G6Q7ky8V4c",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/stock/list.php?store_id=3",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "stock",
+                    "list.php"
+                  ],
+                  "query": [
+                    {
+                      "key": "store_id",
+                      "value": "3"
+                    }
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUxOTQxODMsIm5iZiI6MTc3NTE5NDE4MywiZXhwIjoxNzc1MjgwNTgzLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.sa69tVHfdnu4myu4GE_TBg9-ScVMyxTt4G6Q7ky8V4c",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"id\": 8,\r\n  \"purchase_price\": 2000,\r\n  \"sale_price\": 3000,\r\n  \"gst\": 16\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/stock/update.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "stock",
+                    "update.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "category",
+          "item": [
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUxOTQxODMsIm5iZiI6MTc3NTE5NDE4MywiZXhwIjoxNzc1MjgwNTgzLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.sa69tVHfdnu4myu4GE_TBg9-ScVMyxTt4G6Q7ky8V4c",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/category/list.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "category",
+                    "list.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "technician",
+          "item": [
+            {
+              "name": "add_technician.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyMTg4NTUsIm5iZiI6MTc3NTIxODg1NSwiZXhwIjoxNzc1MzA1MjU1LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.ieUyUcE8-w5vbEmn6kdYZ_9iSIJAUzc6F_05qMejxGg",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/technician/list.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "technician",
+                    "list.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "update.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyMTg4NTUsIm5iZiI6MTc3NTIxODg1NSwiZXhwIjoxNzc1MzA1MjU1LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.ieUyUcE8-w5vbEmn6kdYZ_9iSIJAUzc6F_05qMejxGg",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"id\": 11,\r\n  \"phone\": \"9099999999\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/technician/update.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "technician",
+                    "update.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "job",
+          "item": [
+            {
+              "name": "create.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            },
+            {
+              "name": "assign.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyMTE3OTAsIm5iZiI6MTc3NTIxMTc5MCwiZXhwIjoxNzc1Mjk4MTkwLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.kHsoFzh-ECoElxbcR68xW5IumJBtZlnCT6JgZaY1rCk",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"job_id\": 3,\r\n  \"technician_id\": 9\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/job/assign.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "job",
+                    "assign.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "status_update.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyMjg0NzEsIm5iZiI6MTc3NTIyODQ3MSwiZXhwIjoxNzc1MzE0ODcxLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6OSwicm9sZV9pZCI6NCwic3RvcmVfaWQiOjEsIm5hbWUiOiJUZWNoIiwidXNlcm5hbWUiOiIiLCJlbWFpbCI6InRlY2gxQGdtYWlsLmNvbSIsInBob25lIjoiOTExMTU0MzIxMCIsInJvbGUiOiJ0ZWNobmljaWFuIiwic3RhdHVzIjoxfX0.8Px4A3O3jbxCbdetnT76m1iwltzOoulbi-1X3d3EKD0",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"job_id\": 3,\r\n  \"status\": \"completed\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/job/status_update.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "job",
+                    "status_update.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyMTU3MDcsIm5iZiI6MTc3NTIxNTcwNywiZXhwIjoxNzc1MzAyMTA3LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6OSwicm9sZV9pZCI6NCwic3RvcmVfaWQiOjEsIm5hbWUiOiJUZWNoIiwidXNlcm5hbWUiOiIiLCJlbWFpbCI6InRlY2gxQGdtYWlsLmNvbSIsInBob25lIjoiOTExMTU0MzIxMCIsInJvbGUiOiJ0ZWNobmljaWFuIiwic3RhdHVzIjoxfX0.gR1UOedXAsMkVhCMCEBspOZ1FPJvEKlMqPsTO1dDTI0",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/job/list.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "job",
+                    "list.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "edit.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyMTU3MDcsIm5iZiI6MTc3NTIxNTcwNywiZXhwIjoxNzc1MzAyMTA3LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6OSwicm9sZV9pZCI6NCwic3RvcmVfaWQiOjEsIm5hbWUiOiJUZWNoIiwidXNlcm5hbWUiOiIiLCJlbWFpbCI6InRlY2gxQGdtYWlsLmNvbSIsInBob25lIjoiOTExMTU0MzIxMCIsInJvbGUiOiJ0ZWNobmljaWFuIiwic3RhdHVzIjoxfX0.gR1UOedXAsMkVhCMCEBspOZ1FPJvEKlMqPsTO1dDTI0",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"job_id\": 3,\r\n \r\n  \"problem_description\": \"Display black\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/job/edit.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "job",
+                    "edit.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "delivered.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyMzUzNDIsIm5iZiI6MTc3NTIzNTM0MiwiZXhwIjoxNzc1MzIxNzQyLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6Miwicm9sZV9pZCI6Mywic3RvcmVfaWQiOjEsIm5hbWUiOiJyYWd1bCIsInVzZXJuYW1lIjoicmFndWwiLCJlbWFpbCI6InJhZ3VsQGdtYWlsLmNvbSIsInBob25lIjoiOTk3NjU0MzIxMCIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19.JzW5sNxPtqf78q-jKXcMmHTj4dwi70-FJifdAd4K5Bs",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"job_id\": 3\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/job/delivered.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "job",
+                    "delivered.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "diagnosis",
+          "item": [
+            {
+              "name": "create.php",
+              "protocolProfileBehavior": {
+                "disableBodyPruning": true
+              },
+              "request": {
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"job_id\": 3,\r\n  \"notes\": \"Display IC damaged, need replacement\",\r\n  \"estimated_cost\": 2500\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/diagnosis/create.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "diagnosis",
+                    "create.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "approve.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyMzAyMDAsIm5iZiI6MTc3NTIzMDIwMCwiZXhwIjoxNzc1MzE2NjAwLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6NSwicm9sZV9pZCI6Miwic3RvcmVfaWQiOjEsIm5hbWUiOiJtYW5hZ2VyMSIsInVzZXJuYW1lIjoibWFuYWdlcjEiLCJlbWFpbCI6Im1hbmFnZXIxQGdtYWlsLmNvbSIsInBob25lIjoiOTE3ODU0MzIxMyIsInJvbGUiOiJtYW5hZ2VyIiwic3RhdHVzIjoxfX0.eI-XkVDCZYLwycpmctMul7fLRqHvZgfw8hJd0aBGysw",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/diagnosis/list.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "diagnosis",
+                    "list.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "edit.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyMzA5NzQsIm5iZiI6MTc3NTIzMDk3NCwiZXhwIjoxNzc1MzE3Mzc0LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6OSwicm9sZV9pZCI6NCwic3RvcmVfaWQiOjEsIm5hbWUiOiJUZWNoIiwidXNlcm5hbWUiOiIiLCJlbWFpbCI6InRlY2gxQGdtYWlsLmNvbSIsInBob25lIjoiOTExMTU0MzIxMCIsInJvbGUiOiJ0ZWNobmljaWFuIiwic3RhdHVzIjoxfX0.pZguBb2hf4LU4hP1zHyM-SoqWvPfyqJ7VPTGaz92KFk",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"diagnosis_id\": 2,\r\n  \"estimated_cost\": 3000\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/diagnosis/edit.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "diagnosis",
+                    "edit.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "parts_used",
+          "item": [
+            {
+              "name": "create.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyMzA5NzQsIm5iZiI6MTc3NTIzMDk3NCwiZXhwIjoxNzc1MzE3Mzc0LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6OSwicm9sZV9pZCI6NCwic3RvcmVfaWQiOjEsIm5hbWUiOiJUZWNoIiwidXNlcm5hbWUiOiIiLCJlbWFpbCI6InRlY2gxQGdtYWlsLmNvbSIsInBob25lIjoiOTExMTU0MzIxMCIsInJvbGUiOiJ0ZWNobmljaWFuIiwic3RhdHVzIjoxfX0.pZguBb2hf4LU4hP1zHyM-SoqWvPfyqJ7VPTGaz92KFk",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"job_id\": 3,\r\n  \"product_id\": 3,\r\n  \"qty\": 1\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/parts_used/create.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "parts_used",
+                    "create.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyMzA5NzQsIm5iZiI6MTc3NTIzMDk3NCwiZXhwIjoxNzc1MzE3Mzc0LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6OSwicm9sZV9pZCI6NCwic3RvcmVfaWQiOjEsIm5hbWUiOiJUZWNoIiwidXNlcm5hbWUiOiIiLCJlbWFpbCI6InRlY2gxQGdtYWlsLmNvbSIsInBob25lIjoiOTExMTU0MzIxMCIsInJvbGUiOiJ0ZWNobmljaWFuIiwic3RhdHVzIjoxfX0.pZguBb2hf4LU4hP1zHyM-SoqWvPfyqJ7VPTGaz92KFk",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/parts_used/list.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "parts_used",
+                    "list.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "invoice",
+          "item": [
+            {
+              "name": "create.php",
+              "protocolProfileBehavior": {
+                "disableBodyPruning": true
+              },
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyMzUzNDIsIm5iZiI6MTc3NTIzNTM0MiwiZXhwIjoxNzc1MzIxNzQyLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6Miwicm9sZV9pZCI6Mywic3RvcmVfaWQiOjEsIm5hbWUiOiJyYWd1bCIsInVzZXJuYW1lIjoicmFndWwiLCJlbWFpbCI6InJhZ3VsQGdtYWlsLmNvbSIsInBob25lIjoiOTk3NjU0MzIxMCIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19.JzW5sNxPtqf78q-jKXcMmHTj4dwi70-FJifdAd4K5Bs",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"job_id\": 3\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/invoice/create.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "invoice",
+                    "create.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyMzUzNDIsIm5iZiI6MTc3NTIzNTM0MiwiZXhwIjoxNzc1MzIxNzQyLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6Miwicm9sZV9pZCI6Mywic3RvcmVfaWQiOjEsIm5hbWUiOiJyYWd1bCIsInVzZXJuYW1lIjoicmFndWwiLCJlbWFpbCI6InJhZ3VsQGdtYWlsLmNvbSIsInBob25lIjoiOTk3NjU0MzIxMCIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19.JzW5sNxPtqf78q-jKXcMmHTj4dwi70-FJifdAd4K5Bs",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/invoice/list.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "invoice",
+                    "list.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "generate.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyNzY3OTEsIm5iZiI6MTc3NTI3Njc5MSwiZXhwIjoxNzc1MzYzMTkxLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.ji65r8iwsLLFgUjm3GoA2QicHsH9l2BGXTUq9J276ok",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"job_id\":1\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/invoice/generate.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "invoice",
+                    "generate.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "payment",
+          "item": [
+            {
+              "name": "create.php",
+              "protocolProfileBehavior": {
+                "disableBodyPruning": true
+              },
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyMzUzNDIsIm5iZiI6MTc3NTIzNTM0MiwiZXhwIjoxNzc1MzIxNzQyLCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6Miwicm9sZV9pZCI6Mywic3RvcmVfaWQiOjEsIm5hbWUiOiJyYWd1bCIsInVzZXJuYW1lIjoicmFndWwiLCJlbWFpbCI6InJhZ3VsQGdtYWlsLmNvbSIsInBob25lIjoiOTk3NjU0MzIxMCIsInJvbGUiOiJzYWxlcyIsInN0YXR1cyI6MX19.JzW5sNxPtqf78q-jKXcMmHTj4dwi70-FJifdAd4K5Bs",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n  \"invoice_id\": 1,\r\n  \"amount\": 2000,\r\n  \"payment_mode\": \"cash\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/payment/create.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "payment",
+                    "create.php"
+                  ]
+                }
+              },
+              "response": []
+            },
+            {
+              "name": "list.php",
+              "request": {
+                "method": "GET",
+                "header": []
+              },
+              "response": []
+            }
+          ]
+        },
+        {
+          "name": "dashboard",
+          "item": [
+            {
+              "name": "dashboard.php",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE3NzUyMzc5MjgsIm5iZiI6MTc3NTIzNzkyOCwiZXhwIjoxNzc1MzI0MzI4LCJpc3MiOiJsZW5hLXBvcy1iYWNrZW5kIiwiZGF0YSI6eyJpZCI6MSwicm9sZV9pZCI6MSwic3RvcmVfaWQiOm51bGwsIm5hbWUiOiJxYWRzIiwidXNlcm5hbWUiOiJxYWRzIiwiZW1haWwiOiJxYWRzQGdtYWlsLmNvbSIsInBob25lIjoiOTg3NjU0MzIxMCIsInJvbGUiOiJhZG1pbiIsInN0YXR1cyI6MX19.enmwYrnowjUMHuoqGii0LJPfYW4JuB32PrHcNO3Wdnc",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost/lena_pos/service/dashboard/dashboard.php",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "path": [
+                    "lena_pos",
+                    "service",
+                    "dashboard",
+                    "dashboard.php"
+                  ]
+                }
+              },
+              "response": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
